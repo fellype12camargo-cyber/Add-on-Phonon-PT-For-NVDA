@@ -1,0 +1,28 @@
+Phonon PT - créditos e licenças
+================================
+
+Modelo de voz e vozes do catálogo
+---------------------------------
+Este add-on inclui o modelo "Phonon 40m Portuguese" (gradium/phonon-40m-pt)
+e vozes em português do catálogo gradium/phonon-voices, criados pela
+Gradium (https://gradium.ai/phonon).
+
+Licença: Creative Commons Atribuição-NãoComercial 4.0 Internacional
+(CC BY-NC 4.0) - https://creativecommons.org/licenses/by-nc/4.0/
+
+- Uso NÃO COMERCIAL: este add-on não pode ser vendido nem usado em
+  produto ou serviço pago.
+- Os arquivos do modelo não foram alterados (apenas os pesos não usados
+  na quantização q8 foram omitidos para reduzir o tamanho).
+- Phonon é baseado no Pocket TTS e no codec Mimi, da Kyutai.
+
+Runtime
+-------
+O runtime Phonon (ptts, https://github.com/gradium-ai/xn-ptts) é
+distribuído sob MIT OU Apache-2.0.
+
+Vozes importadas
+----------------
+Vozes que você importa (do Gradium Studio) ficam no seu computador, na
+pasta de configuração do NVDA (phononPT\voices), e não fazem parte deste
+pacote. Clone uma voz apenas com o consentimento de quem fala.

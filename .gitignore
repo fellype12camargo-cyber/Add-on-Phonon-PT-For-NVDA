@@ -1,0 +1,8 @@
+.venv/
+build/
+dist/
+__pycache__/
+*.pyc
+*.nvda-addon
+addon/synthDrivers/phononPT/model/
+addon/synthDrivers/phononPT/host/phonon_host/
